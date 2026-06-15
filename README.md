@@ -6,10 +6,10 @@ Internal tooling and scripts for Bond Data LLC.
 
 This repository contains utilities and workflows used by the Bond Data team.
 
-## Geting Started
+## Getting Started
 
 1. Clone the repository
-2. Install dependancies
+2. Install dependencies
 3. Run the setup script
 
 ## Usage
